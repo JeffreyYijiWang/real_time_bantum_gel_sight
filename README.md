@@ -2,6 +2,10 @@
 
 A Windows desktop acquisition workstation built with PySide6/Qt. It embeds Golan Levin's **actual p5.js GelSight viewer**, including its local MLP/WASM reconstruction, 50-frame untouched calibration, depth view and rotatable mesh. A fourth panel shows RGB-encoded surface normals. Native controls handle the ArtFrame independently of the viewer.
 
+[**Windows guide with 28 screenshots**](docs/window-guide.md) · [Get the full grid and analysis tools](https://github.com/JeffreyYijiWang/tactile-atlas)
+
+[![ArtFrame capture, wrinkle alignment and Touch Library workflows](docs/windows/workflows.png)](docs/window-guide.md)
+
 ## Run on Windows
 
 ```powershell
